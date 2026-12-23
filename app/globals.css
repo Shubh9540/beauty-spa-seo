@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Beauty & Spa Palette (Luxurious Rose-Burgundy + Blush Pink + Warm Ivory) */
+  --color-primary: #a61b4d;
+  --color-primary-dark: #7d1139;
+  --color-primary-deep: #5c0b29;
+  --color-primary-hover: #8c1540;
+  --color-primary-soft: #fcebf2;
+  --color-accent: #d4366e;
+
+  /* Typography Colors */
+  --color-heading: #2a101b;
+  --color-text: #59444d;
+  --color-text-muted: #7a636d;
+
+  /* Surfaces, Borders & Shadows */
+  --color-bg-main: #ffffff;
+  --color-bg-soft: #fef7fa;
+  --color-card: #ffffff;
+  --color-border: #f2dce5;
+  --color-shadow: rgba(166, 27, 77, 0.08);
+}
+
+.hero-surface {
+  background: linear-gradient(115deg, #fff5f8 0%, #fde9f1 48%, #fadce8 100%);
+}
+
+.gradient-cta {
+  background: linear-gradient(90deg, #981645 0%, #c92862 100%);
+}
+
+.gradient-cta:hover {
+  background: linear-gradient(90deg, #7d1139 0%, #a61b4d 100%);
+}
+
+.gradient-header {
+  background: linear-gradient(90deg, #8c1440 0%, #be245b 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 90px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-bg-main);
+  font-family: var(--font-site, 'Inter', system-ui, sans-serif);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display-site, 'Outfit', system-ui, sans-serif);
+}

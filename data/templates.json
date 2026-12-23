@@ -1,0 +1,718 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Inter",
+      "displayFontFamily": "Outfit"
+    }
+  },
+  "categories": {
+    "beauty-spa": {
+      "sections": {
+        "Hero": {
+          "variants": {
+            "beauty-spaHero2": {
+              "eyebrow": "PREMIUM BEAUTY & WELLNESS SPA",
+              "headlineTop": "Relax, Rejuvenate &",
+              "headlineAccent": "Rediscover Your Beauty",
+              "subtitle": "Indulge in expert beauty treatments, therapeutic spa therapies, and personalized wellness care for a healthier, glowing you.",
+              "backgroundImage": "/beauty-spa/hero-spa.webp",
+              "backgroundImageAlt": "Woman relaxing on a luxury spa bed with pink lotus flower and warm candles",
+              "highlights": [
+                {
+                  "icon": "therapists",
+                  "label": "Skilled Therapists"
+                },
+                {
+                  "icon": "hygienic",
+                  "label": "Hygienic & Safe"
+                },
+                {
+                  "icon": "products",
+                  "label": "Premium Products"
+                }
+              ],
+              "form": {
+                "title": "Enquiry Now",
+                "subtitle": "Book Your Beauty & Spa Appointment",
+                "namePlaceholder": "Your Name",
+                "phonePlaceholder": "Phone Number",
+                "emailPlaceholder": "Email Address",
+                "servicePlaceholder": "Select Service",
+                "services": [
+                  "Facial Therapy",
+                  "Body Massage",
+                  "Hair Care & Styling",
+                  "Nail Care",
+                  "Aromatherapy Session"
+                ],
+                "datePlaceholder": "Preferred Date",
+                "submitLabel": "Submit Enquiry",
+                "successMessage": "Thank you! Your spa appointment request has been received. Our team will confirm shortly.",
+                "errorMessage": "Please fill in your name, phone number, and select a service."
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "beauty-spaAboutUs2": {
+              "eyebrow": "About Us",
+              "titleLine1": "Unlimited Luxury for",
+              "titleAccent": "Your Body and Soul",
+              "description": "At AuraGlow Beauty & Spa, we bring together modern beauty techniques and holistic wellness therapies to help you look, feel, and relax at your best. Our expert team is dedicated to providing safe, personalized, and premium care in a calm, luxurious environment.",
+              "images": [
+                {
+                  "src": "/beauty-spa/about-1.webp",
+                  "alt": "Woman enjoying soothing facial skincare treatment in spa"
+                },
+                {
+                  "src": "/beauty-spa/about-2.webp",
+                  "alt": "Therapeutic back and shoulder massage in calm spa room"
+                },
+                {
+                  "src": "/beauty-spa/about-3.webp",
+                  "alt": "Gentle facial acupressure massage for deep relaxation"
+                }
+              ],
+              "highlights": [
+                {
+                  "icon": "therapists",
+                  "label": "Professional & Experienced Therapists"
+                },
+                {
+                  "icon": "products",
+                  "label": "High-Quality, Skin-Safe Products"
+                },
+                {
+                  "icon": "solutions",
+                  "label": "Personalized Beauty & Wellness Solutions"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "beauty-spaServices2": {
+              "eyebrow": "Our Services",
+              "titleDark": "Beauty &",
+              "titleAccent": "Spa Services",
+              "subtitle": "Explore our wide range of beauty, skincare and wellness treatments.",
+              "items": [
+                {
+                  "icon": "facial",
+                  "title": "Facial Therapy",
+                  "description": "Rejuvenate your skin with deep-cleansing facials that remove impurities, restore hydration, improve skin texture, and bring out a healthy, natural glow.",
+                  "image": "/beauty-spa/service-facial.webp",
+                  "alt": "Esthetician performing deep-cleansing facial therapy"
+                },
+                {
+                  "icon": "massage",
+                  "title": "Body Massage",
+                  "description": "Relax, unwind, and relieve stress with our therapeutic massage treatments that ease muscle tension, improve circulation, and restore overall well-being.",
+                  "image": "/beauty-spa/service-massage.webp",
+                  "alt": "Relaxing full body therapeutic spa massage"
+                },
+                {
+                  "icon": "hair",
+                  "title": "Hair Care & Styling",
+                  "description": "From nourishing treatments to stylish cuts and makeovers, our hair care services help strengthen, repair, and enhance your hair, giving you a healthy, shiny look.",
+                  "image": "/beauty-spa/service-hair.webp",
+                  "alt": "Nourishing hair care and salon styling session"
+                },
+                {
+                  "icon": "nail",
+                  "title": "Nail Care",
+                  "description": "Pamper your hands and feet with our professional manicure and pedicure services that cleanse, nourish, and revitalize your nails, keeping them healthy, strong, and stylish.",
+                  "image": "/beauty-spa/service-nail.webp",
+                  "alt": "Luxury manicure and nail care treatment"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "beauty-spaWhyChooseUs2": {
+              "eyebrow": "Why Choose Us",
+              "titleDark": "Why You Choose Our",
+              "titleAccent": "Beauty & Spa Salon",
+              "subtitle": "Experience professional care, luxurious treatments, and a relaxing environment designed to rejuvenate your mind, body, and skin.",
+              "primaryImage": "/beauty-spa/why-massage.webp",
+              "primaryImageAlt": "Woman enjoying aromatherapy massage with warm candles",
+              "secondaryImage": "/beauty-spa/why-mask.webp",
+              "secondaryImageAlt": "Natural herbal clay facial mask treatment",
+              "videoUrl": "https://www.youtube.com/embed/1ZYbU82GVz4?autoplay=1&rel=0",
+              "videoTitle": "AuraGlow Luxury Beauty & Spa Experience",
+              "features": [
+                {
+                  "icon": "staff",
+                  "title": "Qualified Staff",
+                  "description": "Our trained and certified therapists ensure safe, professional, and personalized care."
+                },
+                {
+                  "icon": "relax",
+                  "title": "Relax Zones",
+                  "description": "Unwind in our calm and soothing spaces designed for complete relaxation."
+                },
+                {
+                  "icon": "variety",
+                  "title": "Variety Of Care",
+                  "description": "A wide range of beauty, skincare, and wellness services for your unique needs."
+                },
+                {
+                  "icon": "herbal",
+                  "title": "Herbal Product",
+                  "description": "We use high-quality, skin-friendly, and natural products for safe and effective care."
+                }
+              ]
+            }
+          }
+        },
+        "Pricing": {
+          "variants": {
+            "beauty-spaPricing2": {
+              "eyebrow": "Our Pricing",
+              "titleDark": "Spa & Wellness",
+              "titleAccent": "Price List",
+              "subtitle": "Choose from our most popular spa and skin care services.",
+              "items": [
+                {
+                  "icon": "swedish",
+                  "title": "Swedish Massage",
+                  "duration": "60 Minute Session Packages",
+                  "price": "$60"
+                },
+                {
+                  "icon": "combination",
+                  "title": "Combination Massage",
+                  "duration": "60 Minute Session Packages",
+                  "price": "$65"
+                },
+                {
+                  "icon": "deep-tissue",
+                  "title": "Deep Tissue Massage",
+                  "duration": "45 Minute Session Packages",
+                  "price": "$65"
+                },
+                {
+                  "icon": "hot-stone",
+                  "title": "Hot Stone Massage",
+                  "duration": "55 Minute Session Packages",
+                  "price": "$84"
+                },
+                {
+                  "icon": "relaxing",
+                  "title": "Relaxing Massage",
+                  "duration": "60 Minute Session Packages",
+                  "price": "$55"
+                },
+                {
+                  "icon": "aroma-balance",
+                  "title": "Aroma- Balance",
+                  "duration": "50 Minute Session Packages",
+                  "price": "$80"
+                },
+                {
+                  "icon": "supreme-skincare",
+                  "title": "Supreme Skincare",
+                  "duration": "60 Minute Session Packages",
+                  "price": "$119"
+                },
+                {
+                  "icon": "calming-facial",
+                  "title": "Calming Facial",
+                  "duration": "55 Minute Session Packages",
+                  "price": "$87"
+                },
+                {
+                  "icon": "aromatherapy-facial",
+                  "title": "Aromatherapy Facial",
+                  "duration": "70 Minute Session Packages",
+                  "price": "$95"
+                },
+                {
+                  "icon": "coconut-body",
+                  "title": "Coconut Body",
+                  "duration": "40 Minute Session Packages",
+                  "price": "$90"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "beauty-spaTestimonials2": {
+              "eyebrow": "Testimonials",
+              "titleDark": "What Our",
+              "titleAccent": "Clients Say",
+              "subtitle": "Real experiences from our happy clients who love our beauty and spa services.",
+              "items": [
+                {
+                  "quote": "Amazing experience! The staff is professional, the ambience is so relaxing, and the services are truly rejuvenating. My skin feels fresh and glowing every time I visit.",
+                  "rating": 5,
+                  "name": "Priya Sharma",
+                  "role": "Regular Client",
+                  "avatar": "/beauty-spa/avatar-1.webp",
+                  "avatarAlt": "Priya Sharma portrait"
+                },
+                {
+                  "quote": "I absolutely love the facials and massage therapies here. The team is friendly, hygienic, and very skilled. It's my go-to place for relaxation and self-care.",
+                  "rating": 5,
+                  "name": "Neha Verma",
+                  "role": "Spa Member",
+                  "avatar": "/beauty-spa/avatar-2.webp",
+                  "avatarAlt": "Neha Verma portrait"
+                },
+                {
+                  "quote": "A wonderful spa experience! The services are top-notch, the products are high quality, and the environment is so peaceful. Highly recommended for anyone looking for relaxation.",
+                  "rating": 5,
+                  "name": "Aarti Mehta",
+                  "role": "Loyal Client",
+                  "avatar": "/beauty-spa/avatar-3.webp",
+                  "avatarAlt": "Aarti Mehta portrait"
+                },
+                {
+                  "quote": "From the warm welcome to the soothing aromatherapy facial, every detail feels luxurious. My hair and skin have never looked healthier!",
+                  "rating": 5,
+                  "name": "Riya Kapoor",
+                  "role": "Wellness Guest",
+                  "avatar": "/beauty-spa/avatar-4.webp",
+                  "avatarAlt": "Riya Kapoor portrait"
+                }
+              ]
+            }
+          }
+        },
+        "Partners": {
+          "variants": {
+            "beauty-spaPartners2": {
+              "eyebrow": "Our Trusted Partners",
+              "titleDark": "Premium Beauty",
+              "titleAccent": "Product Brands",
+              "subtitle": "We use top-quality, dermatologist-approved beauty products for safe and effective care.",
+              "items": [
+                {
+                  "id": "loreal",
+                  "name": "L'Oréal Paris",
+                  "logo": "/beauty-spa/partners/loreal.webp",
+                  "alt": "L'Oréal Paris beauty brand logo"
+                },
+                {
+                  "id": "olay",
+                  "name": "Olay",
+                  "logo": "/beauty-spa/partners/olay.webp",
+                  "alt": "Olay skincare brand logo"
+                },
+                {
+                  "id": "neutrogena",
+                  "name": "Neutrogena",
+                  "logo": "/beauty-spa/partners/neutrogena.webp",
+                  "alt": "Neutrogena skincare brand logo"
+                },
+                {
+                  "id": "biotique",
+                  "name": "Biotique",
+                  "logo": "/beauty-spa/partners/biotique.webp",
+                  "alt": "Biotique Advanced Ayurveda brand logo"
+                },
+                {
+                  "id": "lotus",
+                  "name": "Lotus Herbals",
+                  "logo": "/beauty-spa/partners/lotus.webp",
+                  "alt": "Lotus Herbals brand logo"
+                },
+                {
+                  "id": "himalaya",
+                  "name": "Himalaya",
+                  "logo": "/beauty-spa/partners/himalaya.webp",
+                  "alt": "Himalaya Since 1930 brand logo"
+                },
+                {
+                  "id": "vlcc",
+                  "name": "VLCC",
+                  "logo": "/beauty-spa/partners/vlcc.webp",
+                  "alt": "VLCC wellness and beauty brand logo"
+                },
+                {
+                  "id": "ponds",
+                  "name": "Pond's",
+                  "logo": "/beauty-spa/partners/ponds.webp",
+                  "alt": "Pond's skincare brand logo"
+                },
+                {
+                  "id": "garnier",
+                  "name": "Garnier",
+                  "logo": "/beauty-spa/partners/garnier.webp",
+                  "alt": "Garnier beauty brand logo"
+                },
+                {
+                  "id": "nivea",
+                  "name": "Nivea",
+                  "logo": "/beauty-spa/partners/nivea.webp",
+                  "alt": "Nivea skincare brand logo"
+                },
+                {
+                  "id": "lakme",
+                  "name": "Lakmé",
+                  "logo": "/beauty-spa/partners/lakme.webp",
+                  "alt": "Lakmé beauty brand logo"
+                },
+                {
+                  "id": "mamaearth",
+                  "name": "Mamaearth",
+                  "logo": "/beauty-spa/partners/mamaearth.webp",
+                  "alt": "Mamaearth natural skincare brand logo"
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "beauty-spaGallery2": {
+              "eyebrow": "Our Gallery",
+              "titleDark": "Moments of",
+              "titleAccent": "Beauty & Care",
+              "subtitle": "Explore our collection of moments that showcase our commitment to your beauty, wellness, and self-care journey.",
+              "items": [
+                {
+                  "image": "/beauty-spa/gallery-1.webp",
+                  "alt": "Herbal clay facial mask application",
+                  "caption": "Herbal Detox Facial Mask"
+                },
+                {
+                  "image": "/beauty-spa/gallery-2.webp",
+                  "alt": "Aromatherapy essential oil bottle and spa towels",
+                  "caption": "Pure Aromatherapy Essentials"
+                },
+                {
+                  "image": "/beauty-spa/gallery-3.webp",
+                  "alt": "Woman with radiant glowing facial skin",
+                  "caption": "Natural Radiant Skin Glow"
+                },
+                {
+                  "image": "/beauty-spa/gallery-4.webp",
+                  "alt": "Stacked basalt hot stones with purple orchid and candles",
+                  "caption": "Hot Stone Balance Ritual"
+                },
+                {
+                  "image": "/beauty-spa/gallery-5.webp",
+                  "alt": "Relaxing scalp massage and hair spa wash",
+                  "caption": "Nourishing Hair Spa & Scalp Care"
+                },
+                {
+                  "image": "/beauty-spa/gallery-6.webp",
+                  "alt": "Luxury skincare serums and moisturizers on marble tray",
+                  "caption": "Botanical Skincare Collection"
+                },
+                {
+                  "image": "/beauty-spa/gallery-7.webp",
+                  "alt": "Hydrating cream facial treatment",
+                  "caption": "Deep Hydration Facial Care"
+                },
+                {
+                  "image": "/beauty-spa/gallery-8.webp",
+                  "alt": "Rolled white spa towels with plumeria flowers and candles",
+                  "caption": "Serene Sanctuary Ambience"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "beauty-spaFaq2": {
+              "eyebrow": "FAQs",
+              "titleDark": "Frequently Asked",
+              "titleAccent": "Questions",
+              "subtitle": "Find answers to common questions about our services, products, and booking process.",
+              "sideImage": "/beauty-spa/faq-spa.webp",
+              "sideImageAlt": "Woman relaxing peacefully on a spa table with white flower and candles",
+              "items": [
+                {
+                  "question": "1. How can I book an appointment?",
+                  "answer": "You can easily book an appointment through our website, by calling us, or by visiting our salon directly."
+                },
+                {
+                  "question": "2. What beauty services do you offer?",
+                  "answer": "We offer a complete menu of facials, therapeutic body massages, aromatherapy, hair care & styling, and professional manicure & pedicure nail care."
+                },
+                {
+                  "question": "3. Do you use branded and safe products?",
+                  "answer": "Yes, we exclusively use dermatologist-approved, skin-safe, and natural botanical products from trusted beauty brands."
+                },
+                {
+                  "question": "4. Are your services suitable for all skin types?",
+                  "answer": "Absolutely. Our certified therapists assess your skin and hair type before every session to tailor treatments for sensitive, dry, oily, or combination skin."
+                },
+                {
+                  "question": "5. Do you offer any special packages or discounts?",
+                  "answer": "Yes! We offer seasonal wellness packages, bridal glow bundles, and membership perks for regular clients. Ask our front desk or enquire online for current offers."
+                }
+              ]
+            }
+          }
+        },
+        "Locations": {
+          "variants": {
+            "beauty-spaLocations2": {
+              "titleDark": "Our Spa Website Services",
+              "titleAccent": "& Locations",
+              "subtitle": "Explore our spa website designing, development, and digital solutions across top cities and global locations.",
+              "columns": [
+                {
+                  "icon": "india",
+                  "title": "Spa Website Design in India",
+                  "links": [
+                    {
+                      "label": "Spa Website Design Company in Delhi",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Gurgaon",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Mumbai",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Bangalore",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Hyderabad",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Noida",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Kolkata",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Chennai",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Pune",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Ghaziabad",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Cost in India",
+                      "href": "#"
+                    }
+                  ]
+                },
+                {
+                  "icon": "global",
+                  "title": "Spa Website Design - Global",
+                  "links": [
+                    {
+                      "label": "Spa Website Design Company in London",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in New York",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Dubai",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Toronto",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Melbourne",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Sydney",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Paris",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Berlin",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Rome",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Zurich",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Spa Website Design Company in Abu Dhabi",
+                      "href": "#"
+                    }
+                  ]
+                },
+                {
+                  "icon": "services",
+                  "title": "Website Design Services",
+                  "links": [
+                    {
+                      "label": "PSD To HTML Design",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Static Website Design",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Dynamic Website Design",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Corporate Website Design",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Startup Website Design",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Landing Page Website",
+                      "href": "#"
+                    },
+                    {
+                      "label": "E-commerce Website Development",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Multi Vendor Website Development",
+                      "href": "#"
+                    },
+                    {
+                      "label": "CRM Development",
+                      "href": "#"
+                    },
+                    {
+                      "label": "CMS Development",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Custom Website Development",
+                      "href": "#"
+                    }
+                  ]
+                },
+                {
+                  "icon": "tools",
+                  "title": "Tools & Other Solutions",
+                  "links": [
+                    {
+                      "label": "Website Price Calculator",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Website Builder",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Website Cost",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Web Design Company in Washington DC",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Web Design Company in Houston",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Web Design Company in Chicago",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Web Design Company in New Jersey",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Web Design Company in Dallas",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Web Design Company in Austin",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Web Design Company in Calgary",
+                      "href": "#"
+                    },
+                    {
+                      "label": "Web Development Company",
+                      "href": "#"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "beauty-spaHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "beauty-spaAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "beauty-spaServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "beauty-spaWhyChooseUs2"
+        },
+        {
+          "key": "Pricing",
+          "component": "beauty-spaPricing2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "beauty-spaTestimonials2"
+        },
+        {
+          "key": "Partners",
+          "component": "beauty-spaPartners2"
+        },
+        {
+          "key": "Gallery",
+          "component": "beauty-spaGallery2"
+        },
+        {
+          "key": "Faq",
+          "component": "beauty-spaFaq2"
+        },
+        {
+          "key": "Locations",
+          "component": "beauty-spaLocations2"
+        }
+      ]
+    }
+  }
+}
