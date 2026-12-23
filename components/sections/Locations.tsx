@@ -31,7 +31,7 @@ export function Locations({ data }: LocationsProps) {
       id="locations"
       className="w-full bg-[var(--color-bg-main)] py-8 lg:py-14"
     >
-      <div className="mx-auto max-w-[1280px] px-4 lg:px-8">
+      <div className="mx-auto max-w-[1400px] px-4 lg:px-6">
         {/* Centered Header */}
         <div className="mx-auto mb-8 max-w-5xl text-center lg:mb-10">
           <div className="mb-2 flex justify-center">
@@ -49,7 +49,7 @@ export function Locations({ data }: LocationsProps) {
         </div>
 
         {/* 4-Column Directory Cards */}
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
           {data.columns.map((col, idx) => (
             <div
               key={`${col.title}-${idx}`}
@@ -69,10 +69,10 @@ export function Locations({ data }: LocationsProps) {
                   <li key={`${link.label}-${lIdx}`}>
                     <a
                       href={link.href}
-                      className="flex items-center justify-between gap-2 px-4 py-2.5 text-sm font-medium text-[var(--color-text)] transition-colors hover:bg-[var(--color-primary-soft)]/50 hover:text-[var(--color-primary)]"
+                      className="flex items-center justify-between gap-1.5 px-3 py-2 text-[12px] font-medium leading-snug text-[var(--color-text)] transition-colors hover:bg-[var(--color-primary-soft)]/50 hover:text-[var(--color-primary)]"
                     >
-                      <span className="truncate">{link.label}</span>
-                      <FiChevronRight className="h-4 w-4 shrink-0 text-[var(--color-primary)]/70" />
+                      <span>{link.label}</span>
+                      <FiChevronRight className="h-3.5 w-3.5 shrink-0 text-[var(--color-primary)]" />
                     </a>
                   </li>
                 ))}
